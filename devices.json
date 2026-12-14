@@ -2,12 +2,12 @@
   "devices": [
     {
       "deviceId": "F0:24:F9:0D:DE:B0",
-      "expiryDate": "2026-12-31",
+      "expiryDate": "2027-12-31",
       "owner": "Aniruddha"
     },
     {
       "deviceId": "F0:24:F9:0D:45:58",
-      "expiryDate": "2026-12-30",
+      "expiryDate": "2027-12-30",
       "owner": "Device 2"
     },
     {
